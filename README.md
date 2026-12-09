@@ -166,4 +166,15 @@ Exploring automation, developer tools, APIs and modern software solutions.
 
 </div>
 
+## Team Qadeer — My Projects
+
+![Qadeer XTech — Team Qadeer](team-qadeer-poster.jpg)
+
+- **QADEER AI MINI** — WhatsApp bot (Qadeer MD) with 800+ commands: https://qadeer.devs.li
+- **QADEER API** — 190+ free API endpoints with one free key: https://qadeer-ai-api.vercel.app
+- **StableBail** — enhanced Baileys WhatsApp library on npm: https://www.npmjs.com/package/@qadeer-xtech/stablebail
+- **WhatsApp Channel:** https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
+
+QadeerXTech · QadeerTech · Team Qadeer · Qadeer MD · Qadeer AI — projects by **Qadeer Khan**.
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080808,50:651027,100:080808" width="100%"/>
