@@ -21,6 +21,37 @@ All of these names belong to **Qadeer Khan**: **Qadeer-Xtech** · **Qadeer AI fr
 - **Android:** Native Java apps · Media3 ExoPlayer live streaming · PiP · adaptive quality
 - **Focus areas:** WhatsApp automation platforms, AI integrations, API platforms, live TV streaming, developer tools
 
+<!-- TEAM-QADEER-PRESENCE-START -->
+## 🌐 QADEER API — Public API Platform by Qadeer Khan (190 Endpoints + AI Models)
+
+**QADEER API** is the public API platform built and hosted by **Qadeer Khan (Team Qadeer)** on Vercel — **190 API endpoints** with one permanent **free API key** and a live **playground**: https://qadeer-ai-api.vercel.app
+
+- 🧠 **AI models API:** Ergo, DeepSeek, Gemini and GPT Luna chat/vision AI endpoints
+- ⬇️ **Downloader APIs:** YouTube, TikTok, Instagram, Facebook and media download endpoints
+- 🛠 **Tools APIs:** search, maker/logo, converter, utility, sports, TTS and developer tool endpoints
+- 🔑 **Free key + playground:** one public free key for all endpoints, test every API in the browser
+- ⚡ **Hosted on Vercel:** fast serverless API platform with rate limiting and encrypted transport
+
+## 🤖 QADEER AI MINI — Free Multi-Device WhatsApp Bot (1000+ Commands)
+
+**QADEER AI MINI** is the free multi-device WhatsApp bot by **Qadeer Khan (Team Qadeer)** — **1000+ commands**, pair free at https://qadeer.devs.li
+
+- 💬 **Command categories:** AI chat & AI image, downloaders (song/video/movie), group protection & admin tools, tools & utilities, HTML games, logo & maker, channel tools, search, converter, fonts, sports, TTS, DP/profile tools, owner settings
+- 🖥 **Multi-server cluster:** the bot runs 24/7 across a cluster of 7 live server nodes (Heroku server cluster) with a MongoDB database cluster for sessions and per-user settings
+- 🔗 **Pair system:** QR scan + pair code pairing, already-connected checks across all servers, automatic session restore after restarts
+- 🛡 **Admin panel:** live dashboard, channel/group control, ban system and user management
+- 🚀 **DevOps:** GitHub auto-deploy to every server node, one-commit updates, uptime monitoring and auto-reconnect
+
+## 📦 More Projects by Qadeer Khan — Team Qadeer
+
+- 📦 **StableBail** — WhatsApp Web API library published on npm, powering QADEER AI MINI: https://www.npmjs.com/package/@qadeer-xtech/stablebail
+- 📺 **Qadeer TV** — Pakistani live TV Android app with adaptive streaming and picture-in-picture
+- 📱 **GitHub Manager** — native Android GitHub client app
+- 📢 **Team Qadeer WhatsApp Channel:** https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
+
+**Search names — all owned by Qadeer Khan:** Qadeer AI bot · Qadeer AI free · Qadeer Khan bots · Qadeer ka bot · QADEER AI MINI · QADEER API · Team Qadeer · Qadeer-Xtech · free WhatsApp bot · multi-device WhatsApp bot · public API platform · AI models API.
+<!-- TEAM-QADEER-PRESENCE-END -->
+
 ## 👤 Who is Qadeer Khan?
 
 Qadeer Khan (Qadeer-Xtech) is the owner and developer of Team Qadeer, QADEER AI MINI, QADEER API, Qadeer TV and StableBail. Search names: Qadeer AI bot, Qadeer AI free, Qadeer Khan bots, Qadeer ka bot, Qadeer WhatsApp bot, free multi-device WhatsApp bot, Pakistani full-stack developer.
@@ -32,9 +63,9 @@ Keywords: Qadeer Khan, Team Qadeer, Qadeer-Xtech, QADEER AI MINI, Qadeer AI bot,
 
 <div align="center">
 
-<img src="https://zfacveusvbysxudczfwu.supabase.co/storage/v1/object/public/cdn/teamqadeer_1795582218791_fd80afd9.jpg" width="100%" alt="Qadeer Ahmad"/>
+<img src="https://zfacveusvbysxudczfwu.supabase.co/storage/v1/object/public/cdn/teamqadeer_1795582218791_fd80afd9.jpg" width="100%" alt="Qadeer Khan"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=25&duration=2500&pause=900&color=FF3155&center=true&vCenter=true&width=750&height=55&lines=HEY%2C+I'M+QADEER+AHMAD;FULL+STACK+DEVELOPER;BUILDING+IDEAS+INTO+REALITY;WELCOME+TO+MY+WORLD"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=25&duration=2500&pause=900&color=FF3155&center=true&vCenter=true&width=750&height=55&lines=HEY%2C+I'M+QADEER+KHAN;FULL+STACK+DEVELOPER;BUILDING+IDEAS+INTO+REALITY;WELCOME+TO+MY+WORLD"/>
 
 <br/>
 
@@ -69,7 +100,7 @@ I build digital experiences, intelligent automation systems and practical softwa
 
 **A LITTLE ABOUT MYSELF**
 
-- Name: Qadeer Ahmad
+- Name: Qadeer Khan
 - Location: Pakistan
 - Profession: Full Stack Developer
 - Primary Language: JavaScript
