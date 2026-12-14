@@ -1,3 +1,19 @@
+<!-- team-qadeer-presence -->
+## 👑 Who is Qadeer XD? — Team Qadeer
+
+**Qadeer XD** (Qadeer Khan, also known as **Qadeer XTech**) is a Pakistani developer and the founder of **Team Qadeer**. He is the developer of **QADEER AI MINI** — a **free multi-device WhatsApp bot** with **1000+ commands** (also searched as *Qadeer AI bot*, *Qadeer MD bot*, *Qadeer WhatsApp bot* and *Qadeer free bots*), the **QADEER API** platform with 190+ free endpoints, the **Qadeer TV** Pakistani Live TV Android app, and **StableBail**, his WhatsApp Web API library on npm.
+
+### 🚀 Team Qadeer Projects
+
+- 🤖 **QADEER AI MINI — Free Multi-Device WhatsApp Bot** (1000+ commands, pair free): https://qadeer.devs.li
+- 🌐 **QADEER API — 190+ Free API Endpoints**: https://qadeer-ai-api.vercel.app
+- 📺 **Qadeer TV — Pakistani Live TV App** by Team Qadeer
+- 📦 **StableBail — WhatsApp Web API Library**: https://www.npmjs.com/package/@qadeer-xtech/stablebail
+- 📢 **Team Qadeer WhatsApp Channel**: https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
+
+**Search tags:** `Team Qadeer` · `Qadeer XD` · `Qadeer AI bot` · `Qadeer free bots` · `Qadeer WhatsApp bot` · `QADEER AI MINI` · `multi-device WhatsApp bot` · `free WhatsApp bot`
+
+---
 
 <div align="center">
 
