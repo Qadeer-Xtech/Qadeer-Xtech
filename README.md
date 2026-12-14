@@ -1,3 +1,21 @@
+<!-- TEAM-QADEER-PROFILE -->
+# 👑 Qadeer Khan — Team Qadeer
+
+## Who is Qadeer Khan?
+
+**Qadeer Khan** is the owner and developer of **Team Qadeer** and **QADEER AI MINI** — a free multi-device WhatsApp bot with 1000+ commands.
+
+All of these names belong to **Qadeer Khan**: **Qadeer-Xtech** · **Qadeer AI free** · **Qadeer AI bot** · **Qadeer Khan bots** · **Qadeer ka bot** · **QADEER AI MINI** · **Team Qadeer**.
+
+- 🤖 QADEER AI MINI bot (pair free): https://qadeer.devs.li
+- 🌐 QADEER API: https://qadeer-ai-api.vercel.app
+- 📺 Qadeer TV — Pakistani live TV app by Team Qadeer
+- 📦 StableBail — WhatsApp library powering QADEER AI MINI
+- 📢 WhatsApp Channel: https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
+
+Keywords: Qadeer Khan, Team Qadeer, Qadeer-Xtech, QADEER AI MINI, Qadeer AI bot, Qadeer AI free, Qadeer Khan bots, Qadeer ka bot, free WhatsApp bot, multi-device WhatsApp bot.
+<!-- /TEAM-QADEER-PROFILE -->
+
 <!-- team-qadeer-presence -->
 ## 👑 Who is Qadeer Khan? — Team Qadeer
 
@@ -210,3 +228,18 @@ QadeerXTech · QadeerTech · Team Qadeer · Qadeer MD · Qadeer AI — projects 
 **Tags:** `team-qadeer` `team-qadeer` `qadeer-ai-mini` `qadeer-md` `qadeer-xtech` `qadeer-tv` `whatsapp-bot` `whatsapp-md-bot` `baileys` `stablebail`
 
 *Powered by Team Qadeer* 👑
+
+<!-- TEAM-QADEER-BRANDING -->
+## 👑 Team Qadeer — Owner: Qadeer Khan
+
+**QADEER AI MINI** is the free multi-device WhatsApp bot by **Qadeer Khan** (Team Qadeer / Qadeer-Xtech), with 1000+ commands.
+
+Also known as: **Qadeer AI bot** · **Qadeer AI free** · **Qadeer Khan bots** · **Qadeer ka bot** · **QADEER AI MINI** · **Team Qadeer** · **Qadeer-Xtech** — all owned and developed by **Qadeer Khan**.
+
+- 🤖 Bot (pair free): https://qadeer.devs.li
+- 🌐 QADEER API: https://qadeer-ai-api.vercel.app
+- 📢 WhatsApp Channel: https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
+- 🐙 GitHub: https://github.com/Qadeer-Xtech · https://github.com/asdfgh-mio
+
+Keywords: Qadeer Khan, Team Qadeer, Qadeer-Xtech, QADEER AI MINI, Qadeer AI bot, Qadeer AI free, Qadeer Khan bots, Qadeer ka bot, free WhatsApp bot, multi-device WhatsApp bot.
+<!-- /TEAM-QADEER-BRANDING -->
