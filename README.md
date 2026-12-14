@@ -1,36 +1,33 @@
-<!-- TEAM-QADEER-PROFILE -->
 # 👑 Qadeer Khan — Team Qadeer
 
-## Who is Qadeer Khan?
-
-**Qadeer Khan** is the owner and developer of **Team Qadeer** and **QADEER AI MINI** — a free multi-device WhatsApp bot with 1000+ commands.
+**Qadeer Khan** is a **full-stack developer from Pakistan** and the founder of **Team Qadeer**. He builds and hosts complete products end to end — multi-device WhatsApp bot platforms, API platforms, web pair panels, and Android apps — not just scripts.
 
 All of these names belong to **Qadeer Khan**: **Qadeer-Xtech** · **Qadeer AI free** · **Qadeer AI bot** · **Qadeer Khan bots** · **Qadeer ka bot** · **QADEER AI MINI** · **Team Qadeer**.
 
-- 🤖 QADEER AI MINI bot (pair free): https://qadeer.devs.li
-- 🌐 QADEER API: https://qadeer-ai-api.vercel.app
-- 📺 Qadeer TV — Pakistani live TV app by Team Qadeer
-- 📦 StableBail — WhatsApp library powering QADEER AI MINI
-- 📢 WhatsApp Channel: https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
+## 🚀 Hosted Platforms & Live Services
 
-Keywords: Qadeer Khan, Team Qadeer, Qadeer-Xtech, QADEER AI MINI, Qadeer AI bot, Qadeer AI free, Qadeer Khan bots, Qadeer ka bot, free WhatsApp bot, multi-device WhatsApp bot.
-<!-- /TEAM-QADEER-PROFILE -->
-
-<!-- team-qadeer-presence -->
-## 👑 Who is Qadeer Khan? — Team Qadeer
-
-**Team Qadeer** (Qadeer Khan, also known as **Qadeer XTech**) is a Pakistani developer and the founder of **Team Qadeer**. He is the developer of **QADEER AI MINI** — a **free multi-device WhatsApp bot** with **1000+ commands** (also searched as *Qadeer AI bot*, *Qadeer MD bot*, *Qadeer WhatsApp bot* and *Qadeer free bots*), the **QADEER API** platform with 190+ free endpoints, the **Qadeer TV** Pakistani Live TV Android app, and **StableBail**, his WhatsApp Web API library on npm.
-
-### 🚀 Team Qadeer Projects
-
-- 🤖 **QADEER AI MINI — Free Multi-Device WhatsApp Bot** (1000+ commands, pair free): https://qadeer.devs.li
-- 🌐 **QADEER API — 190+ Free API Endpoints**: https://qadeer-ai-api.vercel.app
-- 📺 **Qadeer TV — Pakistani Live TV App** by Team Qadeer
-- 📦 **StableBail — WhatsApp Web API Library**: https://www.npmjs.com/package/@qadeer-xtech/stablebail
+- 🤖 **QADEER AI MINI — Free Multi-Device WhatsApp Bot**: 1000+ commands, multi-server pair system (QR + pair code), admin panel, channel/group tools, games, AI commands — pair free at https://qadeer.devs.li
+- 🌐 **QADEER API — API Platform**: 190 API endpoints (AI, downloaders, tools, search) hosted on Vercel with a free key and playground — https://qadeer-ai-api.vercel.app
+- 📦 **StableBail — WhatsApp Web API Library**: enhanced Baileys library published on npm, powering QADEER AI MINI — https://www.npmjs.com/package/@qadeer-xtech/stablebail
+- 📺 **Qadeer TV — Pakistani Live TV Android App**: native Android app with adaptive streaming, picture-in-picture, favourites and a GitHub-refreshed channel list
+- 📱 **GitHub Manager — Android App**: native Android GitHub client with repo browsing, file viewing and commit history
 - 📢 **Team Qadeer WhatsApp Channel**: https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
 
-**Search tags:** `Team Qadeer` · `Team Qadeer` · `Qadeer AI bot` · `Qadeer free bots` · `Qadeer WhatsApp bot` · `QADEER AI MINI` · `multi-device WhatsApp bot` · `free WhatsApp bot`
+## 🛠 Languages & Tech Stack
 
+- **Languages:** JavaScript · Node.js · Python · Java (Android) · HTML · CSS
+- **Backend & APIs:** Express · REST API design · WhatsApp Web API / Baileys · GitHub API · MongoDB · Supabase
+- **Hosting & Infrastructure:** Heroku (multi-server bot nodes) · Vercel (API platform & pair site) · npm publishing · GitHub Actions-style automation
+- **Android:** Native Java apps · Media3 ExoPlayer live streaming · PiP · adaptive quality
+- **Focus areas:** WhatsApp automation platforms, AI integrations, API platforms, live TV streaming, developer tools
+
+## 👤 Who is Qadeer Khan?
+
+Qadeer Khan (Qadeer-Xtech) is the owner and developer of Team Qadeer, QADEER AI MINI, QADEER API, Qadeer TV and StableBail. Search names: Qadeer AI bot, Qadeer AI free, Qadeer Khan bots, Qadeer ka bot, Qadeer WhatsApp bot, free multi-device WhatsApp bot, Pakistani full-stack developer.
+
+Keywords: Qadeer Khan, Team Qadeer, Qadeer-Xtech, QADEER AI MINI, Qadeer AI bot, Qadeer AI free, Qadeer Khan bots, Qadeer ka bot, free WhatsApp bot, multi-device WhatsApp bot, full-stack developer Pakistan, Node.js developer, API platform, Android developer.
+
+---
 ---
 
 <div align="center">
@@ -212,34 +209,3 @@ Exploring automation, developer tools, APIs and modern software solutions.
 QadeerXTech · QadeerTech · Team Qadeer · Qadeer MD · Qadeer AI — projects by **Qadeer Khan**.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080808,50:651027,100:080808" width="100%"/>
-
-<!-- TEAM-QADEER-BRANDING -->
----
-
-## 👑 Team Qadeer
-
-**QADEER AI MINI** WhatsApp Bot, **Qadeer TV**, **QADEER API** aur **StableBail** — ye sab **Team Qadeer (Team Qadeer / Qadeer XTech)** ke projects hain.
-
-- 🤖 **Bot / Pair Site:** https://qadeer.devs.li
-- 🌐 **QADEER API:** https://qadeer-ai-api.vercel.app
-- 📢 **WhatsApp Channel:** https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
-- 🐙 **GitHub:** https://github.com/Qadeer-Xtech · https://github.com/asdfgh-mio
-
-**Tags:** `team-qadeer` `team-qadeer` `qadeer-ai-mini` `qadeer-md` `qadeer-xtech` `qadeer-tv` `whatsapp-bot` `whatsapp-md-bot` `baileys` `stablebail`
-
-*Powered by Team Qadeer* 👑
-
-<!-- TEAM-QADEER-BRANDING -->
-## 👑 Team Qadeer — Owner: Qadeer Khan
-
-**QADEER AI MINI** is the free multi-device WhatsApp bot by **Qadeer Khan** (Team Qadeer / Qadeer-Xtech), with 1000+ commands.
-
-Also known as: **Qadeer AI bot** · **Qadeer AI free** · **Qadeer Khan bots** · **Qadeer ka bot** · **QADEER AI MINI** · **Team Qadeer** · **Qadeer-Xtech** — all owned and developed by **Qadeer Khan**.
-
-- 🤖 Bot (pair free): https://qadeer.devs.li
-- 🌐 QADEER API: https://qadeer-ai-api.vercel.app
-- 📢 WhatsApp Channel: https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
-- 🐙 GitHub: https://github.com/Qadeer-Xtech · https://github.com/asdfgh-mio
-
-Keywords: Qadeer Khan, Team Qadeer, Qadeer-Xtech, QADEER AI MINI, Qadeer AI bot, Qadeer AI free, Qadeer Khan bots, Qadeer ka bot, free WhatsApp bot, multi-device WhatsApp bot.
-<!-- /TEAM-QADEER-BRANDING -->
