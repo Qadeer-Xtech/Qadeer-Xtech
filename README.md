@@ -49,6 +49,8 @@ All of these names belong to **Qadeer Khan**: **Qadeer-Xtech** · **Qadeer AI fr
 - 📱 **GitHub Manager** — native Android GitHub client app
 - 📢 **Team Qadeer WhatsApp Channel:** https://whatsapp.com/channel/0029VbDfVXuICVfeayL52K2S
 
+**Owner: Qadeer Khan** · QADEER API has 190 endpoints with AI models (Ergo, DeepSeek, Gemini, GPT Luna).
+
 **Search names — all owned by Qadeer Khan:** Qadeer AI bot · Qadeer AI free · Qadeer Khan bots · Qadeer ka bot · QADEER AI MINI · QADEER API · Team Qadeer · Qadeer-Xtech · free WhatsApp bot · multi-device WhatsApp bot · public API platform · AI models API.
 <!-- TEAM-QADEER-PRESENCE-END -->
 
